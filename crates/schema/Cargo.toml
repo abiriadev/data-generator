@@ -15,7 +15,7 @@
 	lazy_static = "1.4.0"
 	md5 = "0.7.0"
 	nanoid = "0.4.0"
-	rand = "0.8.5"
+	rand = "0.8.6"
 	serde = { version = "1.0.147", features = [
 		"derive",
 	] }
